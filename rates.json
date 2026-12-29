@@ -1,0 +1,33 @@
+{
+  "format": 1,
+  "revision": 1,
+  "updated": 20261229,
+  "us": {
+    "until": 20271231,
+    "periods": [
+      { "from": 20250101, "business": 700, "medical": 210, "charity": 140 },
+      { "from": 20260101, "business": 725, "medical": 205, "charity": 140 },
+      { "from": 20260701, "business": 760, "medical": 235, "charity": 140 },
+      { "from": 20270101, "business": 765, "medical": 225, "charity": 140 }
+    ]
+  },
+  "uk": {
+    "until": 20280405,
+    "limit": 100000,
+    "periods": [
+      { "from": 20110406, "first": 450, "after": 250 },
+      { "from": 20260406, "first": 550, "after": 250 },
+      { "from": 20270406, "first": 550, "after": 350, "pending": true }
+    ]
+  },
+  "canada": {
+    "until": 20271231,
+    "limit": 50000,
+    "territoryExtra": 40,
+    "periods": [
+      { "from": 20250101, "first": 720, "after": 660 },
+      { "from": 20260101, "first": 730, "after": 670 },
+      { "from": 20270101, "first": 770, "after": 710 }
+    ]
+  }
+}
